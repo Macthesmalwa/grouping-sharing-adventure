@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- htmlaunch:enhanced:v2 -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22hsl(205%2C72%25%2C58%25)%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22hsl(235%2C72%25%2C44%25)%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22url(%23g)%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2246%22%20text-anchor%3D%22middle%22%20font-family%3D%22ui-sans-serif%2Csystem-ui%2C-apple-system%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%3EG%3C%2Ftext%3E%3C%2Fsvg%3E">
+<meta name="theme-color" content="#5e147b">
+<meta name="description" content="Grouping &amp;amp; Sharing Adventure! | deployed with HTMLaunch">
+<link rel="canonical" href="https://Macthesmalwa.github.io/grouping-sharing-adventure/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Grouping &amp;amp; Sharing Adventure!">
+<meta property="og:title" content="Grouping &amp;amp; Sharing Adventure!">
+<meta property="og:description" content="Grouping &amp;amp; Sharing Adventure! | deployed with HTMLaunch">
+<meta property="og:url" content="https://Macthesmalwa.github.io/grouping-sharing-adventure/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://s.wordpress.com/mshots/v1/https%3A%2F%2FMacthesmalwa.github.io%2Fgrouping-sharing-adventure%2F?w=1200&h=630">
+<meta property="og:image:alt" content="Grouping &amp;amp; Sharing Adventure!">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Grouping &amp;amp; Sharing Adventure!">
+<meta name="twitter:description" content="Grouping &amp;amp; Sharing Adventure! | deployed with HTMLaunch">
+<meta name="twitter:image" content="https://s.wordpress.com/mshots/v1/https%3A%2F%2FMacthesmalwa.github.io%2Fgrouping-sharing-adventure%2F?w=1200&h=630">
+<meta name="twitter:image:alt" content="Grouping &amp;amp; Sharing Adventure!">
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grouping &amp; Sharing Adventure!</title>
+  <style>
+    :root {
+      --bg1: #fff5e4;
+      --bg2: #e3f6ff;
+      --card: #ffffff;
+      --ink: #25294a;
+      --muted: #5f668c;
+      --primary: #ff6b6b;
+      --primary-dark: #e25050;
+      --secondary: #4ecdc4;
+      --secondary-dark: #35aca3;
+      --accent: #ffd166;
+      --accent-dark: #e5b340;
+      --purple: #845ef7;
+      --purple-dark: #6c45e0;
+      --success: #2ecc71;
+      --error: #ff595e;
+      --radius: 24px;
+      --shadow: 0 12px 30px rgba(37, 41, 74, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      user-select: none;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Comic Sans MS", "Chalkboard SE", "Trebuchet MS", system-ui, sans-serif;
+      background: radial-gradient(circle at top left, #ffe8cc 0%, transparent 45%),
+                  radial-gradient(circle at top right, #d0ebff 0%, transparent 45%),
+                  linear-gradient(160deg, var(--bg1), var(--bg2));
+      color: var(--ink);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 18px 14px 40px;
+      overflow-x: hidden;
+    }
+
+    .app {
+      width: 100%;
+      max-width: 900px;
+    }
+
+    header {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 16px 22px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border: 4px solid #ffe066;
+    }
+
+    .title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .mascot {
+      font-size: 2.3rem;
+      animation: bounceMascot 2.2s infinite ease-in-out;
+    }
+
+    @keyframes bounceMascot {
+      0%, 100% { transform: translateY(0) rotate(-3deg); }
+      50% { transform: translateY(-6px) rotate(4deg); }
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.35rem, 3vw, 1.9rem);
+      color: var(--purple-dark);
+      letter-spacing: 0.3px;
+    }
+
+    .subtitle {
+      margin: 2px 0 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .hud {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .pill {
+      background: #f8f9fa;
+      border: 2.5px solid #e9ecef;
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .pill.stars {
+      background: #fff9db;
+      border-color: #ffd43b;
+      color: #b07d00;
+    }
+
+    .icon-btn {
+      border: none;
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      background: var(--secondary);
+      color: #fff;
+      box-shadow: 0 4px 0 var(--secondary-dark);
+      transition: transform 0.1s ease, filter 0.15s ease;
+    }
+
+    .icon-btn:active {
+      transform: translateY(3px);
+      box-shadow: 0 1px 0 var(--secondary-dark);
+    }
+
+    .icon-btn.muted {
+      background: #adb5bd;
+      box-shadow: 0 4px 0 #868e96;
+    }
+
+    .mode-bar {
+      margin-top: 14px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .mode-btn {
+      border: 3px solid transparent;
+      background: rgba(255, 255, 255, 0.85);
+      color: var(--ink);
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 9px 18px;
+      border-radius: 999px;
+      cursor: pointer;
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.06);
+      transition: all 0.15s ease;
+    }
+
+    .mode-btn.active {
+      background: var(--purple);
+      color: #fff;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 18px rgba(132, 94, 247, 0.35);
+    }
+
+    .game-card {
+      margin-top: 16px;
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 24px 22px;
+      box-shadow: var(--shadow);
+      border: 4px solid #d0ebff;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 12px;
+      background: #edf2ff;
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 18px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #4ecdc4, #845ef7, #ff6b6b);
+      border-radius: 999px;
+      transition: width 0.4s ease;
+    }
+
+    .question-badge {
+      display: inline-block;
+      background: #ffe3e3;
+      color: #c92a2a;
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .question-text {
+      font-size: clamp(1.15rem, 2.5vw, 1.45rem);
+      line-height: 1.45;
+      margin: 0 0 18px;
+      color: var(--ink);
+    }
+
+    .visual-stage {
+      background: #f8faff;
+      border: 3px dashed #bac8ff;
+      border-radius: 20px;
+      padding: 18px 14px;
+      min-height: 150px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .pool-items {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      max-width: 680px;
+    }
+
+    .item-chip {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 1.45rem;
+      background: #fff;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+      border: 2px solid #ffd43b;
+      transition: transform 0.15s ease;
+    }
+
+    .item-chip:hover {
+      transform: scale(1.12) rotate(6deg);
+    }
+
+    .groups-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+      width: 100%;
+    }
+
+    .group-box {
+      background: #fff;
+      border: 3px solid #74c0fc;
+      border-radius: 18px;
+      padding: 10px 12px;
+      min-width: 120px;
+      min-height: 82px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      box-shadow: 0 5px 12px rgba(77, 171, 247, 0.15);
+    }
+
+    .group-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #1c7ed6;
+      background: #e7f5ff;
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+
+    .group-items {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 4px;
+      font-size: 1.25rem;
+    }
+
+    .hint-box {
+      background: #fff9db;
+      border-left: 5px solid #ffd43b;
+      padding: 10px 14px;
+      border-radius: 12px;
+      font-size: 0.95rem;
+      color: #664d03;
+      margin-bottom: 18px;
+      display: none;
+    }
+
+    .hint-box.show {
+      display: block;
+      animation: popIn 0.25s ease;
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .opt-btn {
+      background: #fff;
+      border: 3px solid #d0ebff;
+      border-radius: 18px;
+      padding: 14px 10px;
+      font-family: inherit;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--ink);
+      cursor: pointer;
+      box-shadow: 0 5px 0 #a5d8ff;
+      transition: transform 0.1s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .opt-btn:hover:not(:disabled) {
+      transform: translateY(-3px);
+      background: #f0f9ff;
+      border-color: var(--secondary);
+    }
+
+    .opt-btn:active:not(:disabled) {
+      transform: translateY(2px);
+      box-shadow: 0 2px 0 #a5d8ff;
+    }
+
+    .opt-btn.correct {
+      background: #d3f9d8;
+      border-color: var(--success);
+      color: #1b5e20;
+      box-shadow: 0 5px 0 #2ecc71;
+      animation: popIn 0.25s ease;
+    }
+
+    .opt-btn.wrong {
+      background: #ffe3e3;
+      border-color: var(--error);
+      color: #a61e4d;
+      box-shadow: 0 5px 0 #ff595e;
+      animation: shake 0.35s ease;
+    }
+
+    @keyframes popIn {
+      0% { transform: scale(0.92); }
+      60% { transform: scale(1.06); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-7px); }
+      75% { transform: translateX(7px); }
+    }
+
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .btn-hint {
+      background: var(--accent);
+      color: #4a3500;
+      border: none;
+      border-radius: 14px;
+      padding: 10px 16px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      box-shadow: 0 4px 0 var(--accent-dark);
+    }
+
+    .btn-hint:active {
+      transform: translateY(2px);
+      box-shadow: 0 2px 0 var(--accent-dark);
+    }
+
+    .btn-next {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 14px;
+      padding: 11px 22px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      box-shadow: 0 4px 0 var(--primary-dark);
+      display: none;
+    }
+
+    .btn-next.show {
+      display: inline-block;
+      animation: popIn 0.25s ease;
+    }
+
+    .btn-next:active {
+      transform: translateY(2px);
+      box-shadow: 0 2px 0 var(--primary-dark);
+    }
+
+    .feedback-banner {
+      margin-top: 16px;
+      padding: 14px 18px;
+      border-radius: 16px;
+      font-weight: 700;
+      font-size: 1.05rem;
+      display: none;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .feedback-banner.show.good {
+      display: flex;
+      background: #ebfbee;
+      color: #2b8a3e;
+      border: 2.5px solid #69db7c;
+      animation: popIn 0.3s ease;
+    }
+
+    .feedback-banner.show.try-again {
+      display: flex;
+      background: #fff5f5;
+      color: #c92a2a;
+      border: 2.5px solid #ffa8a8;
+      animation: shake 0.35s ease;
+    }
+
+    .summary-screen {
+      text-align: center;
+      padding: 20px 10px;
+      display: none;
+    }
+
+    .summary-screen.show {
+      display: block;
+      animation: popIn 0.35s ease;
+    }
+
+    .trophy {
+      font-size: 4rem;
+      margin-bottom: 8px;
+    }
+
+    .confetti-piece {
+      position: fixed;
+      top: -16px;
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      pointer-events: none;
+      z-index: 999;
+      animation: fall 2.4s linear forwards;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(105vh) rotate(720deg);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="title-wrap">
+        <div class="mascot" id="mascot">🦊</div>
+        <div>
+          <h1>Grouping &amp; Sharing Adventure!</h1>
+          <p class="subtitle">Count groups, multiply, and share equally like a math star!</p>
+        </div>
+      </div>
+      <div class="hud">
+        <div class="pill stars">⭐ Stars: <span id="scoreVal">0</span></div>
+        <div class="pill">🔥 Streak: <span id="streakVal">0</span></div>
+        <button class="icon-btn" id="soundBtn" title="Toggle Sound &amp; Voice">🔊 Sound ON</button>
+      </div>
+    </header>
+
+    <div class="mode-bar">
+      <button class="mode-btn active" data-mode="all">🌈 All Challenges</button>
+      <button class="mode-btn" data-mode="groups">✨ Equal Groups (×)</button>
+      <button class="mode-btn" data-mode="share">🍬 Fair Sharing (÷)</button>
+      <button class="mode-btn" data-mode="tables">🔢 Skip &amp; Tables</button>
+    </div>
+
+    <main class="game-card">
+      <div class="progress-track">
+        <div class="progress-fill" id="progressBar"></div>
+      </div>
+
+      <div id="playArea">
+        <span class="question-badge" id="badgeText">Challenge 1</span>
+        <h2 class="question-text" id="questionText">Loading...</h2>
+
+        <div class="visual-stage" id="visualStage"></div>
+
+        <div class="hint-box" id="hintBox"></div>
+
+        <div class="options-grid" id="optionsGrid"></div>
+
+        <div class="controls-row">
+          <button class="btn-hint" id="hintBtn">💡 Need a Hint?</button>
+          <button class="btn-next" id="nextBtn">Next Challenge ➡️</button>
+        </div>
+
+        <div class="feedback-banner" id="feedbackBanner"></div>
+      </div>
+
+      <div class="summary-screen" id="summaryScreen">
+        <div class="trophy">🏆</div>
+        <h2 id="summaryTitle">Super Math Explorer!</h2>
+        <p id="summaryMsg" style="font-size: 1.1rem; color: var(--muted);"></p>
+        <button class="btn-next show" id="playAgainBtn" style="margin-top: 12px;">Play Another Round 🎉</button>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    const QUESTION_BANK = [
+      {
+        mode: "share",
+        badge: "Beads & Strings",
+        q: "Each string has 7 beads. How many strings can we make with 21 beads?",
+        emoji: "🔵",
+        total: 21,
+        groupSize: 7,
+        answer: 3,
+        hint: "Count beads in groups of 7: 7 (1 string), 14 (2 strings), 21 (3 strings)!"
+      },
+      {
+        mode: "share",
+        badge: "Flower Bracelets",
+        q: "There are 54 flowers. Join 9 flowers to make 1 bracelet. How many bracelets can we make?",
+        emoji: "🌸",
+        total: 54,
+        groupSize: 9,
+        answer: 6,
+        hint: "How many 9s make 54? 9 × 6 = 54!"
+      },
+      {
+        mode: "share",
+        badge: "Rose Vases",
+        q: "There are 25 roses. 5 roses go in 1 vase. How many vases are needed?",
+        emoji: "🌹",
+        total: 25,
+        groupSize: 5,
+        answer: 5,
+        hint: "Skip count by 5s up to 25: 5, 10, 15, 20, 25 — that's 5 vases!"
+      },
+      {
+        mode: "share",
+        badge: "Candle Boxes",
+        q: "Put 27 candles equally into 3 boxes. How many candles will be in each box?",
+        emoji: "🕯️",
+        total: 27,
+        groupsCount: 3,
+        answer: 9,
+        hint: "Share 27 equally into 3 boxes: 3 × 9 = 27!"
+      },
+      {
+        mode: "share",
+        badge: "Tailor Buttons",
+        q: "A tailor puts 6 buttons on 1 shirt. With 30 buttons, how many shirts can get buttons?",
+        emoji: "🟢",
+        total: 30,
+        groupSize: 6,
+        answer: 5,
+        hint: "Count by 6s until you reach 30: 6, 12, 18, 24, 30!"
+      },
+      {
+        mode: "share",
+        badge: "Monkey Bananas",
+        q: "Share 24 bananas equally among 3 monkeys. How many bananas does each monkey get?",
+        emoji: "🍌",
+        total: 24,
+        groupsCount: 3,
+        answer: 8,
+        hint: "24 shared among 3 monkeys is 24 ÷ 3 = 8!"
+      },
+      {
+        mode: "share",
+        badge: "Sweet Sharing",
+        q: "12 gulab jamuns are shared equally among 3 friends. How many does each friend get?",
+        emoji: "🟤",
+        total: 12,
+        groupsCount: 3,
+        answer: 4,
+        hint: "Give 1 to each friend until all 12 are shared: 4 each!"
+      },
+      {
+        mode: "share",
+        badge: "Star Bracelets",
+        q: "Garima has 20 star beads and uses 5 beads per bracelet. How many bracelets can she make?",
+        emoji: "⭐",
+        total: 20,
+        groupSize: 5,
+        answer: 4,
+        hint: "20 beads in groups of 5: 5 + 5 + 5 + 5 = 20!"
+      },
+      {
+        mode: "groups",
+        badge: "Bindi Packets",
+        q: "There are 8 packets of bindis and each packet has 5 bindis. How many bindis in all?",
+        emoji: "🔴",
+        groupsCount: 8,
+        perGroup: 5,
+        answer: 40,
+        hint: "8 groups of 5 means 8 × 5 = 40!"
+      },
+      {
+        mode: "groups",
+        badge: "Shirt Buttons",
+        q: "Bharti puts 4 buttons on each of 7 shirts. How many buttons does she need in total?",
+        emoji: "🟠",
+        groupsCount: 7,
+        perGroup: 4,
+        answer: 28,
+        hint: "7 groups of 4: 4 + 4 + 4 + 4 + 4 + 4 + 4 = 28!"
+      },
+      {
+        mode: "groups",
+        badge: "Pencil Shop",
+        q: "Rita buys 6 pencils costing ₹4 each. How much money will she pay in total?",
+        emoji: "✏️",
+        groupsCount: 6,
+        perGroup: 4,
+        answer: 24,
+        hint: "6 times 4 is 6 × 4 = 24!"
+      },
+      {
+        mode: "groups",
+        badge: "Car Riders",
+        q: "5 people can sit in 1 car. How many people can sit in 8 such cars?",
+        emoji: "🚗",
+        groupsCount: 8,
+        perGroup: 5,
+        answer: 40,
+        hint: "8 cars with 5 people each: 8 × 5 = 40!"
+      },
+      {
+        mode: "groups",
+        badge: "Bouquet Flowers",
+        q: "There are 4 bouquets with 3 flowers in each. How many flowers are there in all?",
+        emoji: "🌻",
+        groupsCount: 4,
+        perGroup: 3,
+        answer: 12,
+        hint: "4 groups of 3 flowers: 3 + 3 + 3 + 3 = 12!"
+      },
+      {
+        mode: "groups",
+        badge: "Car Wheels",
+        q: "There are 7 cars and each car has 4 wheels. How many wheels in total?",
+        emoji: "🛞",
+        groupsCount: 7,
+        perGroup: 4,
+        answer: 28,
+        hint: "7 times 4 wheels is 28!"
+      },
+      {
+        mode: "groups",
+        badge: "Butterfly Wings",
+        q: "There are 3 butterflies, and each butterfly has 2 wings. How many wings in all?",
+        emoji: "🦋",
+        groupsCount: 3,
+        perGroup: 2,
+        answer: 6,
+        hint: "3 groups of 2 wings: 2 + 2 + 2 = 6!"
+      },
+      {
+        mode: "groups",
+        badge: "Octopus Legs",
+        q: "There are 2 octopuses with 8 legs each. How many legs in total?",
+        emoji: "🐙",
+        groupsCount: 2,
+        perGroup: 8,
+        answer: 16,
+        hint: "2 times 8 is 8 + 8 = 16!"
+      },
+      {
+        mode: "tables",
+        badge: "Table of 7",
+        q: "Adding the 3s table and 4s table gives the 7s table! What is 7 × 6?",
+        emoji: "7️⃣",
+        groupsCount: 6,
+        perGroup: 7,
+        answer: 42,
+        hint: "6 × 3 (18) + 6 × 4 (24) = 42!"
+      },
+      {
+        mode: "tables",
+        badge: "Table of 8",
+        q: "Adding the 2s table and 6s table gives the 8s table! What is 8 × 4?",
+        emoji: "8️⃣",
+        groupsCount: 4,
+        perGroup: 8,
+        answer: 32,
+        hint: "4 × 2 (8) + 4 × 6 (24) = 32!"
+      },
+      {
+        mode: "tables",
+        badge: "Table of 6",
+        q: "Adding two 3s tables gives the 6s table! What is 6 × 7?",
+        emoji: "6️⃣",
+        groupsCount: 7,
+        perGroup: 6,
+        answer: 42,
+        hint: "7 × 3 (21) + 7 × 3 (21) = 42!"
+      },
+      {
+        mode: "tables",
+        badge: "Table of 10",
+        q: "10 groups of 8 makes how many in total?",
+        emoji: "🔟",
+        groupsCount: 8,
+        perGroup: 10,
+        answer: 80,
+        hint: "Count by 10s eight times: 10, 20, 30, 40, 50, 60, 70, 80!"
+      }
+    ];
+
+    const COMPLIMENTS = [
+      "Awesome job! You're a super math star!",
+      "Brilliant thinking! Keep shining bright!",
+      "Woohoo! You nailed that grouping!",
+      "Fantastic work! Your math brain is on fire!",
+      "Way to go! Sharing and grouping is a piece of cake for you!",
+      "Super duper! You solved it like a pro!"
+    ];
+
+    let soundEnabled = true;
+    let audioCtx = null;
+    let currentMode = "all";
+    let deck = [];
+    let index = 0;
+    let score = 0;
+    let streak = 0;
+    let answeredCurrent = false;
+
+    const scoreVal = document.getElementById("scoreVal");
+    const streakVal = document.getElementById("streakVal");
+    const soundBtn = document.getElementById("soundBtn");
+    const progressBar = document.getElementById("progressBar");
+    const badgeText = document.getElementById("badgeText");
+    const questionText = document.getElementById("questionText");
+    const visualStage = document.getElementById("visualStage");
+    const hintBox = document.getElementById("hintBox");
+    const optionsGrid = document.getElementById("optionsGrid");
+    const hintBtn = document.getElementById("hintBtn");
+    const nextBtn = document.getElementById("nextBtn");
+    const feedbackBanner = document.getElementById("feedbackBanner");
+    const playArea = document.getElementById("playArea");
+    const summaryScreen = document.getElementById("summaryScreen");
+    const mascot = document.getElementById("mascot");
+
+    function ensureAudio() {
+      if (!soundEnabled) return null;
+      if (!audioCtx) {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        if (Ctx) audioCtx = new Ctx();
+      }
+      if (audioCtx && audioCtx.state === "suspended") {
+        audioCtx.resume().catch(() => {});
+      }
+      return audioCtx;
+    }
+
+    function playTone(freq, duration, type = "sine", delay = 0, gainPeak = 0.16) {
+      const ctx = ensureAudio();
+      if (!ctx) return;
+      const start = ctx.currentTime + delay;
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = type;
+      osc.frequency.setValueAtTime(freq, start);
+      gain.gain.setValueAtTime(0.0001, start);
+      gain.gain.exponentialRampToValueAtTime(gainPeak, start + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.0001, start + duration);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(start);
+      osc.stop(start + duration + 0.02);
+    }
+
+    function playWinSound() {
+      playTone(523.25, 0.14, "triangle", 0, 0.18);
+      playTone(659.25, 0.14, "triangle", 0.11, 0.18);
+      playTone(783.99, 0.16, "triangle", 0.22, 0.2);
+      playTone(1046.5, 0.32, "sine", 0.34, 0.22);
+    }
+
+    function playTryAgainSound() {
+      playTone(310, 0.16, "sawtooth", 0, 0.1);
+      playTone(240, 0.22, "sawtooth", 0.14, 0.1);
+    }
+
+    function playPopSound() {
+      playTone(580, 0.07, "sine", 0, 0.12);
+    }
+
+    function speakCompliment(text) {
+      if (!soundEnabled || !("speechSynthesis" in window)) return;
+      try {
+        window.speechSynthesis.cancel();
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.rate = 1.05;
+        utter.pitch = 1.18;
+        utter.volume = 1.0;
+        window.speechSynthesis.speak(utter);
+      } catch (_) {}
+    }
+
+    function shuffle(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function buildDeck() {
+      const filtered = currentMode === "all"
+        ? QUESTION_BANK
+        : QUESTION_BANK.filter(q => q.mode === currentMode);
+      deck = shuffle(filtered).slice(0, 8);
+      index = 0;
+    }
+
+    function renderVisual(q) {
+      visualStage.innerHTML = "";
+      if (q.groupsCount && q.perGroup) {
+        const grid = document.createElement("div");
+        grid.className = "groups-grid";
+        const shownGroups = Math.min(q.groupsCount, 8);
+        for (let g = 0; g < shownGroups; g++) {
+          const box = document.createElement("div");
+          box.className = "group-box";
+          const lbl = document.createElement("div");
+          lbl.className = "group-label";
+          lbl.textContent = `Group ${g + 1}`;
+          const items = document.createElement("div");
+          items.className = "group-items";
+          const shownItems = Math.min(q.perGroup, 10);
+          items.textContent = q.emoji.repeat(shownItems) + (q.perGroup > 10 ? "…" : "");
+          box.append(lbl, items);
+          grid.appendChild(box);
+        }
+        visualStage.appendChild(grid);
+        if (q.groupsCount > 8) {
+          const note = document.createElement("div");
+          note.style.fontSize = "0.88rem";
+          note.style.color = "var(--muted)";
+          note.textContent = `Showing 8 of ${q.groupsCount} groups (${q.perGroup} in each)`;
+          visualStage.appendChild(note);
+        }
+      } else {
+        const pool = document.createElement("div");
+        pool.className = "pool-items";
+        const shown = Math.min(q.total, 30);
+        for (let i = 0; i < shown; i++) {
+          const chip = document.createElement("div");
+          chip.className = "item-chip";
+          chip.textContent = q.emoji;
+          pool.appendChild(chip);
+        }
+        visualStage.appendChild(pool);
+        if (q.total > 30) {
+          const note = document.createElement("div");
+          note.style.fontSize = "0.88rem";
+          note.style.color = "var(--muted)";
+          note.textContent = `Total items to group/share: ${q.total}`;
+          visualStage.appendChild(note);
+        }
+      }
+    }
+
+    function generateOptions(correct) {
+      const set = new Set([correct]);
+      const deltas = [-3, -2, -1, 1, 2, 3, 4, 5, -4];
+      for (const d of shuffle(deltas)) {
+        if (set.size >= 4) break;
+        const cand = correct + d;
+        if (cand > 0 && cand !== correct) set.add(cand);
+      }
+      while (set.size < 4) {
+        set.add(correct + set.size + 2);
+      }
+      return shuffle([...set]);
+    }
+
+    function launchConfetti() {
+      const colors = ["#ff6b6b", "#ffd166", "#4ecdc4", "#845ef7", "#2ecc71", "#ff922b"];
+      for (let i = 0; i < 28; i++) {
+        const piece = document.createElement("div");
+        piece.className = "confetti-piece";
+        piece.style.left = Math.random() * 100 + "vw";
+        piece.style.background = colors[i % colors.length];
+        piece.style.animationDelay = (Math.random() * 0.45) + "s";
+        piece.style.transform = `rotate(${Math.random() * 360}deg)`;
+        document.body.appendChild(piece);
+        setTimeout(() => piece.remove(), 2900);
+      }
+    }
+
+    function showQuestion() {
+      answeredCurrent = false;
+      playArea.style.display = "block";
+      summaryScreen.classList.remove("show");
+      feedbackBanner.className = "feedback-banner";
+      feedbackBanner.textContent = "";
+      hintBox.classList.remove("show");
+      nextBtn.classList.remove("show");
+      mascot.textContent = "🦊";
+
+      const q = deck[index];
+      progressBar.style.width = `${(index / deck.length) * 100}%`;
+      badgeText.textContent = `Challenge ${index + 1} of ${deck.length} • ${q.badge}`;
+      questionText.textContent = q.q;
+      hintBox.textContent = "💡 " + q.hint;
+
+      renderVisual(q);
+
+      optionsGrid.innerHTML = "";
+      const opts = generateOptions(q.answer);
+      opts.forEach(val => {
+        const btn = document.createElement("button");
+        btn.className = "opt-btn";
+        btn.textContent = val;
+        btn.addEventListener("click", () => handleAnswer(val, btn, q));
+        optionsGrid.appendChild(btn);
+      });
+    }
+
+    function handleAnswer(val, btn, q) {
+      ensureAudio();
+      if (answeredCurrent) return;
+
+      if (val === q.answer) {
+        answeredCurrent = true;
+        btn.classList.add("correct");
+        [...optionsGrid.children].forEach(b => (b.disabled = true));
+        score += 10;
+        streak += 1;
+        scoreVal.textContent = score;
+        streakVal.textContent = streak;
+        mascot.textContent = "🥳";
+
+        const compliment = COMPLIMENTS[Math.floor(Math.random() * COMPLIMENTS.length)];
+        feedbackBanner.className = "feedback-banner show good";
+        feedbackBanner.textContent = `🎉 ${compliment} (+10 ⭐)`;
+
+        playWinSound();
+        launchConfetti();
+        speakCompliment(compliment);
+        nextBtn.classList.add("show");
+      } else {
+        streak = 0;
+        streakVal.textContent = streak;
+        btn.classList.add("wrong");
+        btn.disabled = true;
+        mascot.textContent = "🤔";
+
+        feedbackBanner.className = "feedback-banner show try-again";
+        feedbackBanner.textContent = "Almost! Try counting the groups again or tap Need a Hint!";
+        playTryAgainSound();
+        speakCompliment("Good try! Have another look!");
+      }
+    }
+
+    function showSummary() {
+      progressBar.style.width = "100%";
+      playArea.style.display = "none";
+      summaryScreen.classList.add("show");
+      mascot.textContent = "🏆";
+      const maxScore = deck.length * 10;
+      document.getElementById("summaryTitle").textContent =
+        score >= maxScore * 0.7 ? "Amazing Math Champion! 🌟" : "Great Practice Session! 🎉";
+      document.getElementById("summaryMsg").textContent =
+        `You collected ${score} out of ${maxScore} stars in this round!`;
+      playWinSound();
+      launchConfetti();
+      speakCompliment(`Hooray! You earned ${score} stars!`);
+    }
+
+    hintBtn.addEventListener("click", () => {
+      playPopSound();
+      hintBox.classList.toggle("show");
+    });
+
+    nextBtn.addEventListener("click", () => {
+      playPopSound();
+      index++;
+      if (index < deck.length) {
+        showQuestion();
+      } else {
+        showSummary();
+      }
+    });
+
+    document.getElementById("playAgainBtn").addEventListener("click", () => {
+      playPopSound();
+      score = 0;
+      streak = 0;
+      scoreVal.textContent = score;
+      streakVal.textContent = streak;
+      buildDeck();
+      showQuestion();
+    });
+
+    soundBtn.addEventListener("click", () => {
+      soundEnabled = !soundEnabled;
+      soundBtn.textContent = soundEnabled ? "🔊 Sound ON" : "🔇 Sound OFF";
+      soundBtn.classList.toggle("muted", !soundEnabled);
+      if (!soundEnabled && "speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+      } else if (soundEnabled) {
+        ensureAudio();
+        playPopSound();
+      }
+    });
+
+    document.querySelectorAll(".mode-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        playPopSound();
+        document.querySelectorAll(".mode-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentMode = btn.dataset.mode;
+        buildDeck();
+        showQuestion();
+      });
+    });
+
+    buildDeck();
+    showQuestion();
+  </script>
+</body>
+</html>
+
